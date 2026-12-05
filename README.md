@@ -29,7 +29,7 @@ Senior R&D Engineer at CraftifAI · previously 5G O-RAN radio-unit RTL at HFCL �
 ## Talks and papers
 
 - Embedded World India 2026: *From RISC-V SoC to Running Firmware: A Contract-Driven Agentic Workflow*
-- IEEE CODEC 2023: *A Deep Learning Approach for Position Control of a Mobile Robot* (co-author)
+- IEEE CODEC 2023: *A Deep Learning Approach for Position Control of a Mobile Robot* (co-author) · [paper](https://doi.org/10.1109/CODEC60112.2023.10466131) · [code](https://github.com/srirupa19/EEG_Motor_Imagery)
 
 ## Now working on
 
