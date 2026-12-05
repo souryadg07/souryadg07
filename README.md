@@ -39,4 +39,4 @@ A performance study of the systolic array (where the time goes, and a tiled rede
 
 ## Also
 
-[productivity-tools](https://github.com/souryadg07/productivity-tools): small tools I built for studying and everyday work.
+[productivity-tools](https://github.com/souryadg07/productivity-tools): small toolset I built for studying and everyday work.
