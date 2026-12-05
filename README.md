@@ -4,6 +4,8 @@ RTL design engineer working toward AI-accelerator hardware and architecture.
 
 Senior R&D Engineer at CraftifAI · previously 5G O-RAN radio-unit RTL at HFCL · B.Tech Electrical Engineering, Jadavpur University
 
+[LinkedIn](https://www.linkedin.com/in/souryadasgupta/)
+
 ## Selected work
 
 | Project | What it shows | Result |
