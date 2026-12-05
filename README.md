@@ -12,7 +12,7 @@ Senior R&D Engineer at CraftifAI Â· previously 5G O-RAN radio-unit RTL at HFCL Â
 |---|---|---|
 | [systolic-array-accelerator](https://github.com/souryadg07/systolic-array-accelerator) | 16x16 int16 systolic array, one DSP48E2 per processing element, AXI DMA integration, bare-metal board test on the Kria KV260 | 26/26 board checks, 6.34 Âµs per matmul, +4.07 ns WNS at 100 MHz |
 | [foc-current-loop-ip](https://github.com/souryadg07/foc-current-loop-ip) | Pure-RTL pipelined field-oriented-control datapath with AXI-Stream backpressure, no vendor IP | 19-clock latency, +5.17 ns WNS at 100 MHz, 1,152 LUTs |
-| [qos-dma-subsystem](https://github.com/souryadg07/qos-dma-subsystem) | DMA and shared-memory subsystem with QoS arbitration for RISC-V-controlled accelerators, RTL and UVM | In progress |
+| [accelerator-data-movement](https://github.com/souryadg07/accelerator-data-movement) | How data movement limits a small AI accelerator: the systolic array fed by the open-source iDMA engine, with a performance model checked against board measurements | Starting December 2026 |
 
 ## Industry work (not public)
 
@@ -35,7 +35,7 @@ Senior R&D Engineer at CraftifAI Â· previously 5G O-RAN radio-unit RTL at HFCL Â
 
 ## Now working on
 
-A performance study of the systolic array (where the time goes, and a tiled redesign), and the QoS-aware DMA subsystem.
+[accelerator-data-movement](https://github.com/souryadg07/accelerator-data-movement): first, measuring where the time goes in the systolic array; then tiling larger matrices through iDMA, building a performance model, and improving the biggest cost.
 
 ## Also
 
