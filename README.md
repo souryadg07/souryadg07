@@ -14,9 +14,17 @@ Senior R&D Engineer at CraftifAI · previously 5G O-RAN radio-unit RTL at HFCL �
 
 ## Industry work (not public)
 
-- **5G O-RAN radio unit (HFCL):** designed the uplink data path of an 8T8R beamformer on a Zynq UltraScale+ RFSoC and brought it up on hardware to a correct constellation; earlier, a 32K-entry beam-weight table on cascaded URAM and an eCPRI control-plane parser at 195 MHz.
-- **Router board control (HFCL):** consolidated two Lattice MachXO3LF FPGAs and a fan-controller IC into one FPGA, cutting the BOM cost by 12%.
-- **Agentic AI for FPGA design (CraftifAI):** multi-agent workflows that take designs from specification and RTL to verified bitstreams and running firmware.
+- **5G O-RAN radio unit, HFCL (2023–2025):** designed the uplink data path of an 8T8R beamformer on a Zynq UltraScale+ RFSoC and brought it up on hardware with Keysight test equipment to a correct constellation, including tracing a hung stream to a control pulse lost between the 491 and 245 MHz clock domains. Earlier: a 32K-entry beam-weight table on cascaded URAM and an eCPRI control-plane parser at 195 MHz.
+- **Router board control, HFCL (2025–2026):** owned the Power & Timing and LED FPGAs (Lattice MachXO3LF) that boot the routers' Intel Atom processor; hardening them cut field stability issues by 28.9%. Then consolidated both FPGAs and a fan-controller IC into one FPGA, cutting the BOM cost by 12%.
+- **Agentic AI for FPGA design, CraftifAI (2026–):** multi-agent workflows that take designs from specification and RTL to verified bitstreams and running firmware on the board.
+
+## Toolbox
+
+- **Design:** SystemVerilog, Verilog, VHDL; AXI4, AXI4-Lite, AXI-Stream, AXI DMA, eCPRI; clock domain crossing, static timing analysis, timing closure; scan chains and JTAG
+- **Verification:** class-based SystemVerilog testbenches, UVM; Questa, XSim, Verilator
+- **FPGA:** AMD Vivado and Vitis (Zynq UltraScale+, RFSoC, Kria KV260, ZCU106); Lattice Radiant and Diamond (MachXO2/MachXO3)
+- **Software:** C (embedded, multi-threaded), Python, Tcl; Embedded Linux and Yocto; Qualcomm SDX65/62 modem integration
+- **AI for EDA:** multi-agent systems, MCP servers, LLM-driven RTL-to-bitstream flows
 
 ## Talks and papers
 
